@@ -15,7 +15,8 @@ ShowPostNavLinks: true
 ShowWordCount: true
 ShowRssButtonInSectionTermList: true
 draft: false
-hiddenInHomeList: true
+build:
+  list: never
 cover:
   image: fb67c9ad61316fe3651.webp
   alt: sauron-image

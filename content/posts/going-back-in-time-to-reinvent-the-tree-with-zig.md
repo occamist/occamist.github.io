@@ -14,7 +14,8 @@ ShowPostNavLinks: true
 ShowWordCount: true
 ShowRssButtonInSectionTermList: true
 draft: false
-hiddenInHomeList: true
+build:
+  list: never
 cover:
   image: bo-tree.webp
   alt: bodhi-tree
