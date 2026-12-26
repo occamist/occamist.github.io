@@ -15,10 +15,14 @@ ShowPostNavLinks: true
 ShowWordCount: true
 ShowRssButtonInSectionTermList: true
 draft: false
+hiddenInHomeList: true
 cover:
   image: fb67c9ad61316fe3651.webp
   alt: sauron-image
 ---
+
+> **Note:** [Pauron](https://github.com/occamist/pauron) is no longer active or
+> maintained.
 
 I have been quiet for a few months, the reason being I had an opportunity to develop new
 interesting things and I have been experimenting with some other technologies while trying

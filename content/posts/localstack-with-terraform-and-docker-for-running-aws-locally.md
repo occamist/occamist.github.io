@@ -16,6 +16,9 @@ ShowPostNavLinks: true
 ShowWordCount: true
 ShowRssButtonInSectionTermList: true
 draft: false
+cover:
+  image: localstack-containers.webp
+  alt: shipping-containers
 ---
 
 ## The Intro

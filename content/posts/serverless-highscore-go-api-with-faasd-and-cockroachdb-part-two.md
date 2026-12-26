@@ -16,6 +16,9 @@ ShowPostNavLinks: true
 ShowWordCount: true
 ShowRssButtonInSectionTermList: true
 draft: false
+cover:
+  image: faasd-arcade-highscore.webp
+  alt: arcade-machines
 ---
 
 ## The Intro

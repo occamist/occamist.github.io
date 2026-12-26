@@ -16,6 +16,9 @@ ShowPostNavLinks: true
 ShowWordCount: true
 ShowRssButtonInSectionTermList: true
 draft: false
+cover:
+  image: faasd-server-rack.webp
+  alt: server-rack
 ---
 
 ## The Series Intro
