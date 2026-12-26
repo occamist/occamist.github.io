@@ -14,10 +14,14 @@ ShowPostNavLinks: true
 ShowWordCount: true
 ShowRssButtonInSectionTermList: true
 draft: false
+hiddenInHomeList: true
 cover:
   image: bo-tree.webp
   alt: bodhi-tree
 ---
+
+> **Note:** The [`bo`](https://github.com/occamist/bo) project is archived and no longer
+> maintained.
 
 Over the Christmas holiday, I migrated the classic UNIX `tree` utility to Zig, creating a
 modernized fork called [`bo`](https://github.com/occamist/bo). The original tree project
